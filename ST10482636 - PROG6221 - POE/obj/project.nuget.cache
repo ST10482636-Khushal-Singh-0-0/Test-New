@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "8ZMmLb/bCh8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lab_services_student\\OneDrive - ADvTECH Ltd\\Documents\\GitHub\\prog6221-g2-2026-part1-ST10482636-Khushal-Singh-0-0\\ST10482636 - PROG6221 - POE\\ST10482636 - PROG6221 - POE.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lab_services_student\\.nuget\\packages\\system.windows.extensions\\10.0.0-preview.1.25080.5\\system.windows.extensions.10.0.0-preview.1.25080.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "ST10482636 - PROG6221 - POE depends on System.Windows.Extensions (>= 10.0.0-preview.1.25060.2) but System.Windows.Extensions 10.0.0-preview.1.25060.2 was not found. System.Windows.Extensions 10.0.0-preview.1.25080.5 was resolved instead.",
+      "projectPath": "C:\\Users\\lab_services_student\\OneDrive - ADvTECH Ltd\\Documents\\GitHub\\prog6221-g2-2026-part1-ST10482636-Khushal-Singh-0-0\\ST10482636 - PROG6221 - POE\\ST10482636 - PROG6221 - POE.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\lab_services_student\\OneDrive - ADvTECH Ltd\\Documents\\GitHub\\prog6221-g2-2026-part1-ST10482636-Khushal-Singh-0-0\\ST10482636 - PROG6221 - POE\\ST10482636 - PROG6221 - POE.csproj",
+      "libraryId": "System.Windows.Extensions",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

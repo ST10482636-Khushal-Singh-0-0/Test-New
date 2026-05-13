@@ -1,0 +1,49 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ST10482636 - PROG6221 - POE/1.0.0": {
+        "dependencies": {
+          "System.Windows.Extensions": "10.0.0-preview.1.25080.5"
+        },
+        "runtime": {
+          "ST10482636 - PROG6221 - POE.dll": {}
+        }
+      },
+      "System.Windows.Extensions/10.0.0-preview.1.25080.5": {
+        "runtime": {
+          "lib/net10.0/System.Windows.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.8005"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net10.0/System.Windows.Extensions.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.25.8005"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ST10482636 - PROG6221 - POE/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Windows.Extensions/10.0.0-preview.1.25080.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WouQ8TEGde++WM6s3mSOC/l3jtGAexvBmA24m0/0JCN8bIzdXOsgd0zig68EoN6bXQ0o0ZrvWxbvtGMVBwsUeg==",
+      "path": "system.windows.extensions/10.0.0-preview.1.25080.5",
+      "hashPath": "system.windows.extensions.10.0.0-preview.1.25080.5.nupkg.sha512"
+    }
+  }
+}
